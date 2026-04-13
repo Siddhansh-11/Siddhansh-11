@@ -1,16 +1,21 @@
-## Hi there 👋
+# Siddhansh Sarkar
 
-<!--
-**Siddhansh-11/Siddhansh-11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build multi-agent systems — orchestration, RAG, tool integration, observability, cost control.
 
-Here are some ideas to get you started:
+## Current
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Juggernaut 2.0** — Multi-tenant GTM platform on Google ADK + GCP
+
+- Orchestrator-worker architecture on Vertex AI
+- Tenant-specific RAG (Google Embeddings 2, pgvector, Firestore)
+- 20+ SaaS tools via MCP servers with agent skills
+- Two-layer eval suite, 3-tier budget gates, Langfuse observability
+- Deployed on Cloud Run, Firestore, BigQuery, Cloud SQL, GCS
+
+## Previously
+
+**Flash Tech** — Co-founded the tech arm of Western International Group ($2.5B conglomerate). Migrated monolith → event-driven microservices. 30-person team. 9+ brand stores. GMV $5M → $100M.
+
+## Links
+- LinkedIn - https://linkedin.com/in/siddhansh-sarkar
+- Website - https://www.juggernot.ai
