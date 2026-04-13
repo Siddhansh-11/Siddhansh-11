@@ -9,7 +9,7 @@ I design and build multi-agent systems — orchestration, RAG, tool integration,
 - Orchestrator-worker architecture on Vertex AI
 - Tenant-specific RAG (Google Embeddings 2, pgvector, Firestore)
 - 20+ SaaS tools via MCP servers with agent skills
-- Two-layer eval suite, 3-tier budget gates, Langfuse observability
+- Eval suite + budget gates, Langfuse observability
 - Deployed on Cloud Run, Firestore, BigQuery, Cloud SQL, GCS
 
 ## Previously
