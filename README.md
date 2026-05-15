@@ -6,8 +6,6 @@ AI Agent Architect based in Dubai. 12+ years building platforms, now building mu
 
 **Juggernaut 2.0** is a multi-agent GTM platform built on Google ADK and Vertex AI. An orchestrator coordinates specialized agents across lead discovery, outreach, content production, video, and inbox monitoring. Multi-tenant, observable via Langfuse, cost-controlled with 3-tier budget gates, deployed to GCP.
 
-I built both a Claude Agent Teams version and a Google ADK version of the same system. The takeaway: the value is in the coordination patterns, not the framework.
-
 [Architecture walkthrough](https://github.com/Siddhansh-11/juggernaut-architecture)
 
 ## Before agents
