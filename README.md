@@ -1,6 +1,6 @@
 # Hey, I'm Sid.
 
-AI Agent Architect based in Dubai. 12+ years building platforms, now building multi-agent systems that actually ship.
+AI Engineer and Agent Architect based in Dubai. 12+ years building platforms, now building multi-agent systems that actually ship.
 
 ## What I'm working on
 
